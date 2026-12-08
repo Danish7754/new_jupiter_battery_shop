@@ -1,0 +1,16 @@
+automotive:
+  name: Automotive Batteries
+  slug: automotive-batteries
+  description: Batteries for cars and commercial vehicles
+  is_active: true
+
+inverter:
+  name: Inverter Batteries
+  slug: inverter-batteries
+  description: Batteries for home and office backup systems
+  is_active: false
+
+solar:
+  name: Solar Batteries
+  slug: solar-batteries
+  is_active: true

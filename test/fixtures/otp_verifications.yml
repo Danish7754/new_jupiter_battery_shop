@@ -1,0 +1,4 @@
+expired_for_other_phone:
+  phone: "9876543211"
+  otp_digest: "fixture-digest"
+  expires_at: 2020-01-01 00:00:00
